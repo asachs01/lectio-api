@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Dependency maintenance (conservative, DigitalOcean App Platform deploy-on-main):
+  - `helmet` 8.3.0 → 9.0.0 (major; build/lint/tests green, `/mcp/health` verified)
+  - `@opentelemetry/auto-instrumentations-node` 0.83.1 → 0.84.1
+  - `@opentelemetry/instrumentation-express` 0.73.0 → 0.74.1
+  - `@opentelemetry/semantic-conventions` 1.38.0 → 1.45.0
+  - `compression` 1.7.4 → 1.8.2
+  - `express-rate-limit` 8.7.5 → 8.7.6 (root + mcp-server)
+  - `rate-limiter-flexible` 11.6.2 → 11.7.1
+  - `swagger-ui-express` 5.0.0 → 5.0.1
+  - `typeorm` 1.1.3 → 1.1.4
+  - `lint-staged` 17.6.3 → 17.7.0
+  - `typescript-eslint` 8.74.0 → 8.75.0 (root + mcp-server)
+  - `eslint` 10.16.0 → 10.17.0 (root + mcp-server)
+  - mcp-server: `tsx` 4.23.15 → 4.23.16, `@types/node` 22.20.7 → 22.20.8
+- Left for later: `ioredis` 5.x → 6.x (major Redis client API risk); moderate `glob`/`minimatch`/`jest`/`swagger-jsdoc` audit findings (no non-breaking fix; `npm audit fix --force` would downgrade swagger-jsdoc)
+
 ### Added
 - MCP Elicitation support for interactive user prompts during tool execution
 - Elicitation schemas for tradition selection, search type guidance, and parameter collection
